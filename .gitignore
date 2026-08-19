@@ -1,0 +1,27 @@
+# APM dependencies
+apm_modules/
+
+# for hands-on, intentionally ignore apm.lock.yaml
+apm.lock.yaml
+
+.opencode/plugins/
+
+# apex working directory
+.apex-work/
+
+# skills get from apm 
+.agents/
+
+# mics
+.env
+
+# Build
+build/
+*.o
+image_registration
+
+# Image registration outputs (results only)
+output/*.mp4
+output/*.json
+
+

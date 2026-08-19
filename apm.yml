@@ -1,0 +1,24 @@
+name: vega-hands-on-cuda
+version: 1.0.0
+target: opencode
+
+devDependencies:
+  apm:
+    - name: apexsh
+      marketplace: apex-marketplace
+      version: "apexsh-v0.1.0"
+    - name: target-setup
+      marketplace: apex-marketplace
+      version: "target-setup-v0.1.1"
+    - name: port-cpp2cuda
+      marketplace: apex-marketplace
+      version: "port-cpp2cuda-v0.1.2"
+    - name: interactive-review
+      marketplace: apex-marketplace
+      version: "interactive-review-v0.1.1"
+    - name: nsys-profiler
+      marketplace: apex-marketplace
+      version: "nsys-profiler-v0.1.1"
+    - name: nsys-analyzer
+      marketplace: apex-marketplace
+      version: "nsys-analyzer-v0.2.0"
